@@ -1,13 +1,13 @@
 {
-  "at": "2026-10-26T09:01:47.213Z",
-  "run": "202610260855215",
+  "at": "2026-11-02T11:13:38.050Z",
+  "run": "202611021106398",
   "service": "https://tls.peet.ws/api/all",
   "engines": [
     {
       "label": "witness-safari",
       "engine": "safari",
       "token": null,
-      "at": "2026-10-26T09:00:02.018Z",
+      "at": "2026-11-02T11:11:45.926Z",
       "verdict": "ENGINE-TIMEOUT",
       "witnessed": false,
       "error": "engine-timeout-after-240s",
@@ -22,29 +22,27 @@
     {
       "label": "witness-safari-ios",
       "engine": "safari-ios",
-      "token": "obs=safari-ios.202610260855215.8yegbz",
-      "at": "2026-10-26T09:01:38.378Z",
-      "readback": "ios-screenshot-ocr",
-      "error": null,
-      "pngEvidence": "/Users/runner/work/genoe-pulse/genoe-pulse/free-truth-probe/genes/receipts/observer/witness-ios-obs=safari-ios.202610260855215.8yegbz.png",
-      "readbackPreview": "9:00\nMaps\nCalendar\nMon\n26\nCalendar\nPhotos\nReminders\nNews\nMaps\nHealth\nWallet\nSettings\nQ Search\n",
-      "peet": {
-        "ok": false
-      },
+      "token": "obs=safari-ios.202611021106398.bpphfc",
+      "at": "2026-11-02T11:13:37.881Z",
+      "readback": "readback-failed",
+      "error": "screenshot failed",
+      "pngEvidence": null,
+      "readbackPreview": null,
+      "peet": null,
       "recorderB": null,
       "local": {
         "refJa4": "t13d2013h2_a09f3c656075_7f0f34a4126d",
         "refH2": null,
         "declaredH2": "msap"
       },
-      "verdict": "READBACK-FAILED",
+      "verdict": "CHANNEL-UNAVAILABLE",
       "witnessed": false
     },
     {
       "label": "witness-chrome",
       "engine": "chrome",
-      "token": "obs=chrome.202610260855215.gekmc7",
-      "at": "2026-10-26T08:59:48.113Z",
+      "token": "obs=chrome.202611021106398.nv3ea3",
+      "at": "2026-11-02T11:10:58.870Z",
       "readback": "readback-failed",
       "error": "spawnSync /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ETIMEDOUT",
       "pngEvidence": null,
@@ -62,39 +60,21 @@
     {
       "label": "witness-firefox",
       "engine": "firefox",
-      "token": "obs=firefox.202610260855215.a1lxs8",
-      "at": "2026-10-26T09:01:47.208Z",
-      "readback": "webdriver-source",
-      "error": null,
+      "token": "obs=firefox.202611021106398.isdks1",
+      "at": "2026-11-02T11:12:28.880Z",
+      "readback": "readback-failed",
+      "error": "no webdriver session — *** You are running in headless mode.",
       "pngEvidence": null,
       "readbackPreview": null,
-      "peet": {
-        "ok": true,
-        "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
-        "ja4_r": null,
-        "ja3_hash": null,
-        "h2": null,
-        "h2PseudoOrder": null,
-        "userAgent": null,
-        "tokenEcho": true
-      },
-      "recorderB": {
-        "ok": false
-      },
+      "peet": null,
+      "recorderB": null,
       "local": {
         "refJa4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
         "refH2": null,
         "declaredH2": "mpas"
       },
-      "cross": {
-        "ja4AgreeLocal": true,
-        "ja4AgreeRecorderB": null,
-        "corpusHit": null,
-        "h2AgreeLocal": null,
-        "h2AgreeDeclared": null
-      },
-      "verdict": "WITNESSED-LOCAL",
-      "witnessed": true
+      "verdict": "CHANNEL-UNAVAILABLE",
+      "witnessed": false
     }
   ]
 }
