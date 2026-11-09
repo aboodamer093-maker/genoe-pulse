@@ -1,8 +1,8 @@
 {
   "label": "witness-firefox",
   "engine": "firefox",
-  "token": "obs=firefox.202611021106398.isdks1",
-  "at": "2026-11-02T11:12:28.880Z",
+  "token": "obs=firefox.202611091131242.6gqlqi",
+  "at": "2026-11-09T11:37:57.840Z",
   "readback": "readback-failed",
   "error": "no webdriver session — *** You are running in headless mode.",
   "pngEvidence": null,
