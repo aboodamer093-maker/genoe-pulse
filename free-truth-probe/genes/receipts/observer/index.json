@@ -1,13 +1,13 @@
 {
-  "at": "2026-11-09T11:38:27.003Z",
-  "run": "202611091131242",
+  "at": "2026-11-23T12:47:18.454Z",
+  "run": "202611231239493",
   "service": "https://tls.peet.ws/api/all",
   "engines": [
     {
       "label": "witness-safari",
       "engine": "safari",
       "token": null,
-      "at": "2026-11-09T11:36:19.466Z",
+      "at": "2026-11-23T12:44:21.141Z",
       "verdict": "ENGINE-TIMEOUT",
       "witnessed": false,
       "error": "engine-timeout-after-240s",
@@ -22,27 +22,29 @@
     {
       "label": "witness-safari-ios",
       "engine": "safari-ios",
-      "token": "obs=safari-ios.202611091131242.kwztf4",
-      "at": "2026-11-09T11:38:26.939Z",
-      "readback": "readback-failed",
-      "error": "screenshot failed",
-      "pngEvidence": null,
-      "readbackPreview": null,
-      "peet": null,
+      "token": "obs=safari-ios.202611231239493.krn02e",
+      "at": "2026-11-23T12:47:18.353Z",
+      "readback": "ios-screenshot-ocr",
+      "error": null,
+      "pngEvidence": "/Users/runner/work/genoe-pulse/genoe-pulse/free-truth-probe/genes/receipts/observer/witness-ios-obs=safari-ios.202611231239493.krn02e.png",
+      "readbackPreview": "12:45\n\"donate\": \"Please consider donating to keep\nthis API running. Visit https://tls.peet.ws\",\n\"ip\": \"13.105.117.203:39540\"\n\"http_version\": \"h2\",\n\"method\" : \"GET\"\n\"user_agent\":\n\"Mozilla/5.0 (iPhone; CPU iPhone\nOS 18_7 like Mac OS X) AppleWebKit/605.1.15\n(KHTML, like\nGecko) Version/26.2 Mobile/15E148\nSafari/604.1\"\n\"tls\": {\n\"ciphers\": 1\n\"TLS GREASE (OX7A7A)\"\n\"TLS_ AES 256 GCM\n_SHA384\",\n\"TLS_CHACHA20_POLY1305_SHA256\",\n\"TLS AES 128 GCM SHA256\"\n\"TLS ECDHE ECDSA WITH AES\n_256_GCM_SHA384\"\n\"TLS_ECDHE\n_",
+      "peet": {
+        "ok": false
+      },
       "recorderB": null,
       "local": {
         "refJa4": "t13d2013h2_a09f3c656075_7f0f34a4126d",
         "refH2": null,
         "declaredH2": "msap"
       },
-      "verdict": "CHANNEL-UNAVAILABLE",
+      "verdict": "READBACK-FAILED",
       "witnessed": false
     },
     {
       "label": "witness-chrome",
       "engine": "chrome",
-      "token": "obs=chrome.202611091131242.2v9v2e",
-      "at": "2026-11-09T11:35:50.213Z",
+      "token": "obs=chrome.202611231239493.un0147",
+      "at": "2026-11-23T12:43:34.841Z",
       "readback": "readback-failed",
       "error": "spawnSync /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ETIMEDOUT",
       "pngEvidence": null,
@@ -60,8 +62,8 @@
     {
       "label": "witness-firefox",
       "engine": "firefox",
-      "token": "obs=firefox.202611091131242.6gqlqi",
-      "at": "2026-11-09T11:37:57.840Z",
+      "token": "obs=firefox.202611231239493.ig6o0k",
+      "at": "2026-11-23T12:45:43.473Z",
       "readback": "readback-failed",
       "error": "no webdriver session — *** You are running in headless mode.",
       "pngEvidence": null,
