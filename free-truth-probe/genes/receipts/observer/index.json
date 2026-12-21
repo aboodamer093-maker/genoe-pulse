@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-07T13:31:51.835Z",
-  "run": "202612071325216",
+  "at": "2026-12-21T10:41:20.498Z",
+  "run": "202612211033426",
   "service": "https://tls.peet.ws/api/all",
   "engines": [
     {
       "label": "witness-safari",
       "engine": "safari",
       "token": null,
-      "at": "2026-12-07T13:29:30.550Z",
+      "at": "2026-12-21T10:38:47.944Z",
       "verdict": "ENGINE-TIMEOUT",
       "witnessed": false,
       "error": "engine-timeout-after-240s",
@@ -22,12 +22,12 @@
     {
       "label": "witness-safari-ios",
       "engine": "safari-ios",
-      "token": "obs=safari-ios.202612071325216.pvjfk9",
-      "at": "2026-12-07T13:31:51.752Z",
+      "token": "obs=safari-ios.202612211033426.x781wn",
+      "at": "2026-12-21T10:41:20.423Z",
       "readback": "ios-screenshot-ocr",
       "error": null,
-      "pngEvidence": "/Users/runner/work/genoe-pulse/genoe-pulse/free-truth-probe/genes/receipts/observer/witness-ios-obs=safari-ios.202612071325216.pvjfk9.png",
-      "readbackPreview": "1:30\n\"donate\": \"Please consider donating to keep\nthis API running. Visit https://tls.peet.ws\",\n\"ip\": \"13.105.117.202:43122\"\n\"http_version\": \"h2\",\n\"method\" : \"GET\"\n\"user_agent\":\n\"Mozilla/5.0 (iPhone; CPU iPhone\nOS 18\n_7 like Mac OS X) AppleWebKit/605.1.15\n(KHTML, like\nGecko) Version/26.2 Mobile/15E148\nSafari/604.1\"\n\"tls\": {\n\"ciphers\": 1\n\"TLS GREASE (OX1A1A)\"\n\"TLS_AES 256 GCM SHA384\",\n\"TLS_CHACHA20_POLY1305_SHA256\",\n\"TLS_AES 128 GCM SHA256\"\n\"IIS_ECDHE_ECDSA_WITH_ AES_256_GCM_SHA384\"\n\"TLS_ECDHE\n_EC",
+      "pngEvidence": "/Users/runner/work/genoe-pulse/genoe-pulse/free-truth-probe/genes/receipts/observer/witness-ios-obs=safari-ios.202612211033426.x781wn.png",
+      "readbackPreview": "10:39\nReader Available\n",
       "peet": {
         "ok": false
       },
@@ -43,8 +43,8 @@
     {
       "label": "witness-chrome",
       "engine": "chrome",
-      "token": "obs=chrome.202612071325216.mr3sb7",
-      "at": "2026-12-07T13:29:24.515Z",
+      "token": "obs=chrome.202612211033426.wsu2so",
+      "at": "2026-12-21T10:38:32.324Z",
       "readback": "readback-failed",
       "error": "spawnSync /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ETIMEDOUT",
       "pngEvidence": null,
@@ -62,10 +62,10 @@
     {
       "label": "witness-firefox",
       "engine": "firefox",
-      "token": "obs=firefox.202612071325216.lc084l",
-      "at": "2026-12-07T13:30:33.324Z",
+      "token": "obs=firefox.202612211033426.ccxwnc",
+      "at": "2026-12-21T10:41:20.477Z",
       "readback": "readback-failed",
-      "error": "no webdriver session — status:200 {\"value\":{\"message\":\"\",\"ready\":true}}",
+      "error": "no webdriver session — *** You are running in headless mode.\n[WARN  glean_core::core] failed to clear internal client info storage: An Rkv error occurred: key/value pair not found\n[WARN  glean_core::core] failed to clear internal client info storage: An Rkv error occurred: key/value pair not found",
       "pngEvidence": null,
       "readbackPreview": null,
       "peet": null,
