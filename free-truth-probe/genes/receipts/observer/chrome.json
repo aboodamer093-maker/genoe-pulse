@@ -1,8 +1,8 @@
 {
   "label": "witness-chrome",
   "engine": "chrome",
-  "token": "obs=chrome.202612211033426.wsu2so",
-  "at": "2026-12-21T10:38:32.324Z",
+  "token": "obs=chrome.202612281134308.6hlyc7",
+  "at": "2026-12-28T11:39:14.675Z",
   "readback": "readback-failed",
   "error": "spawnSync /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ETIMEDOUT",
   "pngEvidence": null,

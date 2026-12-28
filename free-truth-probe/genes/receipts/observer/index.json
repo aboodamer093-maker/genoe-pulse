@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-21T10:41:20.498Z",
-  "run": "202612211033426",
+  "at": "2026-12-28T11:41:05.218Z",
+  "run": "202612281134308",
   "service": "https://tls.peet.ws/api/all",
   "engines": [
     {
       "label": "witness-safari",
       "engine": "safari",
       "token": null,
-      "at": "2026-12-21T10:38:47.944Z",
+      "at": "2026-12-28T11:39:36.701Z",
       "verdict": "ENGINE-TIMEOUT",
       "witnessed": false,
       "error": "engine-timeout-after-240s",
@@ -22,29 +22,27 @@
     {
       "label": "witness-safari-ios",
       "engine": "safari-ios",
-      "token": "obs=safari-ios.202612211033426.x781wn",
-      "at": "2026-12-21T10:41:20.423Z",
-      "readback": "ios-screenshot-ocr",
-      "error": null,
-      "pngEvidence": "/Users/runner/work/genoe-pulse/genoe-pulse/free-truth-probe/genes/receipts/observer/witness-ios-obs=safari-ios.202612211033426.x781wn.png",
-      "readbackPreview": "10:39\nReader Available\n",
-      "peet": {
-        "ok": false
-      },
+      "token": "obs=safari-ios.202612281134308.3bqfat",
+      "at": "2026-12-28T11:41:05.121Z",
+      "readback": "readback-failed",
+      "error": "screenshot failed",
+      "pngEvidence": null,
+      "readbackPreview": null,
+      "peet": null,
       "recorderB": null,
       "local": {
         "refJa4": "t13d2013h2_a09f3c656075_7f0f34a4126d",
         "refH2": null,
         "declaredH2": "msap"
       },
-      "verdict": "READBACK-FAILED",
+      "verdict": "CHANNEL-UNAVAILABLE",
       "witnessed": false
     },
     {
       "label": "witness-chrome",
       "engine": "chrome",
-      "token": "obs=chrome.202612211033426.wsu2so",
-      "at": "2026-12-21T10:38:32.324Z",
+      "token": "obs=chrome.202612281134308.6hlyc7",
+      "at": "2026-12-28T11:39:14.675Z",
       "readback": "readback-failed",
       "error": "spawnSync /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ETIMEDOUT",
       "pngEvidence": null,
@@ -62,10 +60,10 @@
     {
       "label": "witness-firefox",
       "engine": "firefox",
-      "token": "obs=firefox.202612211033426.ccxwnc",
-      "at": "2026-12-21T10:41:20.477Z",
+      "token": "obs=firefox.202612281134308.wchsjr",
+      "at": "2026-12-28T11:40:34.635Z",
       "readback": "readback-failed",
-      "error": "no webdriver session — *** You are running in headless mode.\n[WARN  glean_core::core] failed to clear internal client info storage: An Rkv error occurred: key/value pair not found\n[WARN  glean_core::core] failed to clear internal client info storage: An Rkv error occurred: key/value pair not found",
+      "error": "no webdriver session — *** You are running in headless mode.",
       "pngEvidence": null,
       "readbackPreview": null,
       "peet": null,

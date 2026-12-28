@@ -1,21 +1,19 @@
 {
   "label": "witness-safari-ios",
   "engine": "safari-ios",
-  "token": "obs=safari-ios.202612211033426.x781wn",
-  "at": "2026-12-21T10:41:20.423Z",
-  "readback": "ios-screenshot-ocr",
-  "error": null,
-  "pngEvidence": "/Users/runner/work/genoe-pulse/genoe-pulse/free-truth-probe/genes/receipts/observer/witness-ios-obs=safari-ios.202612211033426.x781wn.png",
-  "readbackPreview": "10:39\nReader Available\n",
-  "peet": {
-    "ok": false
-  },
+  "token": "obs=safari-ios.202612281134308.3bqfat",
+  "at": "2026-12-28T11:41:05.121Z",
+  "readback": "readback-failed",
+  "error": "screenshot failed",
+  "pngEvidence": null,
+  "readbackPreview": null,
+  "peet": null,
   "recorderB": null,
   "local": {
     "refJa4": "t13d2013h2_a09f3c656075_7f0f34a4126d",
     "refH2": null,
     "declaredH2": "msap"
   },
-  "verdict": "READBACK-FAILED",
+  "verdict": "CHANNEL-UNAVAILABLE",
   "witnessed": false
 }
